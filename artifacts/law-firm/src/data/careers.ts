@@ -1,0 +1,58 @@
+export const openPositions = [
+  {
+    id: 1,
+    title: 'Associate Attorney — Corporate Law',
+    type: 'Full-Time',
+    location: 'New York, NY',
+    experience: '2–5 years',
+    description: 'We are seeking a driven associate to join our corporate law practice. The ideal candidate has experience in M&A transactions and corporate governance matters at a top-tier firm.',
+    requirements: [
+      'J.D. from an ABA-accredited law school (top 25 preferred)',
+      '2-5 years of experience in corporate law at a major law firm',
+      'Strong drafting and analytical skills',
+      'New York Bar admission required',
+    ],
+  },
+  {
+    id: 2,
+    title: 'Senior Associate — Criminal Defense',
+    type: 'Full-Time',
+    location: 'New York, NY',
+    experience: '5–8 years',
+    description: 'Our criminal defense group is growing and seeks a senior associate with significant white-collar and federal trial experience. Prior prosecution experience is a strong plus.',
+    requirements: [
+      'J.D. from a top-tier law school',
+      '5-8 years of white-collar criminal defense experience',
+      'Federal trial experience strongly preferred',
+      'Prior DOJ or U.S. Attorney\'s Office experience a plus',
+    ],
+  },
+  {
+    id: 3,
+    title: 'Paralegal — Real Estate',
+    type: 'Full-Time',
+    location: 'New York, NY',
+    experience: '3+ years',
+    description: 'An experienced paralegal is needed to support our real estate attorneys on complex commercial transactions and property litigation matters.',
+    requirements: [
+      'Associate\'s degree or Paralegal Certificate',
+      '3+ years of experience in real estate law',
+      'Proficiency in legal research and document review',
+      'Excellent organizational and communication skills',
+    ],
+  },
+  {
+    id: 4,
+    title: 'Legal Research Analyst',
+    type: 'Full-Time',
+    location: 'Remote (US)',
+    experience: '1–3 years',
+    description: 'Support multiple practice groups with in-depth legal research, drafting memoranda, and monitoring regulatory developments. Ideal for recent law school graduates.',
+    requirements: [
+      'J.D. or currently enrolled in accredited law school',
+      'Strong research and writing skills',
+      'Experience with Westlaw and LexisNexis',
+      'Ability to handle multiple priorities under deadline',
+    ],
+  },
+];
